@@ -16,7 +16,7 @@ st.set_page_config(
 @st.cache_data
 def load_cashbook():
     try:
-        df = pd.read_excel("data/august_cashbook.xlsx")
+        df = pd.read_excel("august_cashbook.xlsx")
         
         # Clean column names (remove extra spaces)
         df.columns = df.columns.str.strip()
@@ -1020,4 +1020,5 @@ st.markdown(
     </div>
     """,
     unsafe_allow_html=True
+
 )
